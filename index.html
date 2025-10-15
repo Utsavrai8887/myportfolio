@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Utsav Rai | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #faf7ff;
+      color: #222;
+    }
+    .navbar {
+      background: #3d0066;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+    .navbar .nav-link {
+      color: #e9dcff !important;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+    .navbar .nav-link:hover {
+      color: #ff85c1 !important;
+      text-shadow: 0 0 5px #ff85c1;
+    }
+    .navbar-brand {
+      font-weight: 700;
+      color: #fff !important;
+      letter-spacing: 1px;
+    }
+    #hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      background: linear-gradient(-45deg, #4b0082, #8a2be2, #6a0dad, #ff66cc);
+      background-size: 400% 400%;
+      animation: gradient 10s ease infinite;
+      text-align: center;
+      flex-direction: column;
+    }
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    #hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+    #hero p {
+      font-size: 1.3rem;
+      color: #f3e6ff;
+    }
+    .typing-text {
+      color: #ffb3ec;
+      font-weight: 600;
+      border-right: 3px solid #fff;
+      white-space: nowrap;
+      overflow: hidden;
+      animation: typing 4s steps(22) infinite alternate, blink 0.8s infinite;
+    }
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+    section { padding: 90px 0; }
+    #about { background-color: #fff; }
+    #skills { background-color: #f6edff; }
+    #about img {
+      border: 4px solid #8a2be2;
+      box-shadow: 0 0 15px rgba(138, 43, 226, 0.3);
+    }
+    .skill-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .skill-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 25px rgba(138, 43, 226, 0.4);
+    }
+    .skill-card h5 {
+      color: #6a0dad;
+      margin-top: 10px;
+      font-weight: 600;
+    }
+    #contact .btn {
+      background: linear-gradient(90deg, #8a2be2, #ff66cc);
+      color: white;
+      font-weight: 600;
+      border: none;
+      transition: 0.4s;
+    }
+    #contact .btn:hover {
+      background: linear-gradient(90deg, #ff66cc, #8a2be2);
+      box-shadow: 0 0 15px rgba(255, 102, 204, 0.7);
+    }
+    footer {
+      background: #3d0066;
+      color: #f0e6ff;
+      padding: 25px 0;
+      text-align: center;
+    }
+    footer a {
+      color: #ff80bf;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    [data-fade] {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+    [data-fade].visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Utsav</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<section id="hero">
+  <h1>Hello, I'm <span style="color:#ffb3ec;">Utsav Rai</span></h1>
+  <p class="typing-text">MERN Stack Developer | Web Enthusiast</p>
+</section>
+
+<section id="about" class="container" data-fade>
+  <h2 class="text-center mb-5 fw-bold text-uppercase">About Me</h2>
+  <div class="row align-items-center">
+    <div class="col-md-4 text-center mb-4">
+      <img src="./utsav.jpg" class="img-fluid rounded-circle" alt="Utsav">
+    </div>
+    <div class="col-md-8">
+      <p>
+        Hi! I’m <strong>Utsav Rai</strong>, a passionate <strong>MERN Full Stack Developer</strong> who loves transforming ideas into powerful, user-friendly web applications.
+      </p>
+      <p>
+        I enjoy solving complex problems, exploring new technologies, and continuously improving my skills to stay ahead in the ever-evolving world of web development.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" data-fade>
+  <div class="container text-center">
+    <h2 class="fw-bold text-uppercase mb-5">Skills</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="skill-card"><h5>HTML</h5><p>50%</p></div></div>
+      <div class="col-md-4"><div class="skill-card"><h5>CSS</h5><p>40%</p></div></div>
+      <div class="col-md-4"><div class="skill-card"><h5>JavaScript</h5><p>30%</p></div></div>
+      <div class="col-md-4"><div class="skill-card"><h5>Bootstrap</h5><p>40%</p></div></div>
+      <div class="col-md-4"><div class="skill-card"><h5>Python</h5><p>45%</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="container" data-fade>
+  <h2 class="text-center mb-5 fw-bold text-uppercase">Contact Me</h2>
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <form id="contact-form">
+        <input type="hidden" name="access_key" value="e649cbc5-1a74-4738-9ce0-4d4ec6b676af">
+        <input type="hidden" name="subject" value="New Contact from Portfolio">
+        <input type="hidden" name="from_name" value="Utsav Rai Portfolio">
+        <input type="checkbox" name="botcheck" style="display: none;">
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" class="form-control" name="name" required placeholder="Your Name">
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" name="email" required placeholder="Your Email">
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Message</label>
+          <textarea class="form-control" name="message" rows="4" required placeholder="Your Message"></textarea>
+        </div>
+        <button type="submit" class="btn w-100">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Utsav Rai. All rights reserved.</p>
+  <p>
+    <a href="https://www.linkedin.com/in/prashant-singh-492616382" target="_blank">LinkedIn</a> |
+    <a href="https://github.com/userprashant1512-spec" target="_blank">GitHub</a>
+  </p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  });
+  document.querySelectorAll('[data-fade]').forEach(el => observer.observe(el));
+</script>
+<script>
+  document.getElementById("contact-form").addEventListener("submit", async function (e) {
+    e.preventDefault();
+    const form = this;
+    const button = form.querySelector("button");
+    const originalText = button.textContent;
+    const formData = new FormData(form);
+    const jsonData = {};
+    formData.forEach((value, key) => {
+      jsonData[key] = value;
+    });
+    try {
+      button.textContent = "Sending...";
+      button.disabled = true;
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(jsonData),
+      });
+      const result = await response.json();
+      if (result.success) {
+        alert("Message sent successfully!");
+        form.reset();
+      } else {
+        alert("Failed to send message. Please try again.");
+      }
+    } catch (error) {
+      alert("An error occurred. Try again later.");
+    } finally {
+      button.textContent = originalText;
+      button.disabled = false;
+    }
+  });
+</script>
+</body>
+</html>
